@@ -11,7 +11,7 @@ This option is used to disable or enable the update checker.
 ```yaml
 metrics: true
 ```
-This option is used to disable sending metrics to [bStats](https://bstats.org/). Disabling this may reduce the CPU usage very slightly.
+This option is used to disable sending metrics to [bStats](https://bstats.org/plugin/bukkit/PerWorldPlugins/15794). Disabling this may reduce the CPU usage very slightly.
 
 ## Blacklist/Whitelist
 ```yaml
