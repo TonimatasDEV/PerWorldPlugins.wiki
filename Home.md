@@ -1,4 +1,3 @@
-[![Hits](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki.svg)](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki/)
 # Home
  ---
 ### Description
@@ -12,8 +11,10 @@ PerWorldPlugins is a Minecraft plugin that allows server administrators to assig
 ### Tutorials
 [![Alt text](https://img.youtube.com/vi/7LLl2EaTiC0/0.jpg)](https://www.youtube.com/watch?v=7LLl2EaTiC0)
 
-
 ### Download
  - [SpigotMC](https://www.spigotmc.org/resources/perworldplugins.96161/)
  - [Modrinth](https://modrinth.com/plugin/perworldplugins/versions)
  - [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/perworldplugins-updated/files)
+ - [Hangar](https://hangar.papermc.io/TonimatasDEV/PerWorldPlugins)
+
+[![Hits](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki.svg)](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki/)
