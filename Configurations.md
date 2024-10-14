@@ -13,6 +13,12 @@ metrics: true
 ```
 This option is used to disable sending metrics to [bStats](https://bstats.org/plugin/bukkit/PerWorldPlugins/15794). Disabling this may reduce the CPU usage very slightly.
 
+## Disabled message
+```yaml
+disabledCommandMessage: "&4[Server]: &f{player} this command is disabled for {world}."
+```
+This message will be sent every time a person puts a blocked command without an alternative
+
 ## Blacklist/Whitelist
 ```yaml
 blacklist: true
