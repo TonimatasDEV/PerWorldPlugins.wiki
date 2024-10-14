@@ -1,8 +1,5 @@
 # Groups
- ---
-
 ## Create a group
- ---
 Go to **groups.yml** and enter the following:
 
 ```yaml
@@ -14,7 +11,6 @@ groupname:
 The **"gropname"** is the name of the group must be in lowercase, and the **"WorldName"** would be the names of the worlds.
 
 ## Use the group
- ---
 
 To use the group, you must go to **config.yml** and add the following text:
 
