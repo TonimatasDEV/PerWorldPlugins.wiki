@@ -1,3 +1,4 @@
+[![Hits](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki.svg)](https://hits.sh/github.com/tonimatasdev/perworldplugins/wiki/)
 # Home
  ---
 ### Description
