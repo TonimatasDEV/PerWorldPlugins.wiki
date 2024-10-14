@@ -1,5 +1,4 @@
 # Configurations
- ---
 ### config.yml
 
 ## Update Checker
