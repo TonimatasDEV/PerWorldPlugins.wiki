@@ -1,5 +1,4 @@
 # Home
- ---
 ### Description
 PerWorldPlugins is a Minecraft plugin that allows server administrators to assign different plugins to different worlds in the game. This means that administrators can have different plugins enabled on different worlds, allowing them to customize the game experience for players in each world. For example, an administrator could enable a construction plugin in a construction world, but disable it in a survival world.
 
